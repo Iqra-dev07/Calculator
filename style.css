@@ -1,0 +1,83 @@
+.wrapper{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+}
+.h1{
+    text-align: center;
+    font-size: 45px;
+    transition: 0.3s ease-in;
+    color: rgb(60, 62, 187);
+    
+}
+
+
+.container{
+    text-align: center;
+    background-color: #74ABE2;
+    padding: 15px;
+    /* height: 200px; */
+    /* width: 20%; */
+    margin: 0;
+    /* display: inline-block;   */
+    padding: 28px;
+
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 10px;
+
+    border-radius: 10px;
+    animation: slideUp 0.6s ease;
+}
+
+@keyframes slideUp {
+    from { transform: translateY(50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+
+button{
+    font-size: 20px;
+    padding: 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+button:hover{
+    transform: scale(1.05);
+    box-shadow: 2px 2px 15px rgba(82, 91, 82, 0.185);
+}
+
+.equal{
+    grid-column: span 2;
+    background-color: rgb(35, 192, 35);
+    color: white;
+    font-weight: bolder;
+}
+
+#input{
+    width: 100%;
+    grid-column: span 4;
+    height: 65px;
+    border: none;
+    border-radius: 10px;
+    box-shadow: inset 0 0 rgba(7, 13, 20, 0.5);
+    text-align: right;
+    outline: none;
+    font-size: 30px;
+}
+
+.top{
+    background-color: red;
+    color: white;
+    font-weight: bold;
+}
+
+.side{
+    background-color: orange;
+    color: white;
+    font-weight: bold;
+}
+
